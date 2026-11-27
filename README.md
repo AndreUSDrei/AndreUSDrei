@@ -35,10 +35,15 @@ Construo APIs REST, aplicações web e automações com IA. Tenho experiência p
 ![RAG](https://img.shields.io/badge/Arquitetura-RAG-1f6feb?style=for-the-badge)
 
 **Linguagens:** Python · JavaScript · C# · PHP · Java · C++
+
 **Front-end e mobile:** HTML5 · CSS3 · React · Vite · React Native
+
 **Back-end:** Flask · APIs REST
+
 **Bancos de dados:** MySQL · SQL Server · SQLite · ChromaDB
+
 **Cloud e DevOps:** Docker · Docker Compose · AWS (EC2, S3, CloudWatch) · Git · GitHub · n8n
+
 **IA:** Arquitetura RAG · OpenAI API (embeddings e LLMs) · ElevenLabs API
 
 ---
