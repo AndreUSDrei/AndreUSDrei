@@ -1,6 +1,7 @@
 # Olá, eu sou o Andreus 👋
 
 **Desenvolvedor Full Stack Júnior** | Back-end · Dados · IA aplicada
+
 Formando em Análise e Desenvolvimento de Sistemas pela **Fatec Sorocaba** (conclusão em dez/2026) · Sorocaba, SP
 
 Construo APIs REST, aplicações web e automações com IA. Tenho experiência prática com **Python (Flask)**, **React**, **bancos relacionais e vetoriais**, **Docker** e **AWS**, além de atuação em suporte de TI na Prefeitura Municipal de Sorocaba.
